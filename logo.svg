@@ -1,5 +1,28 @@
+
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
-<rect width="500" height="500" rx="100" fill="#ffffff"/>
-<text x="65" y="350" font-size="300" font-weight="bold" fill="#D4AF37" font-family="Arial">G</text>
-<text x="230" y="350" font-size="300" font-weight="bold" fill="#654321" font-family="Arial">P</text>
+<defs>
+<linearGradient id="gold">
+<stop stop-color="#FFD700"/>
+<stop offset="1" stop-color="#B8860B"/>
+</linearGradient>
+<linearGradient id="brown">
+<stop stop-color="#8B4513"/>
+<stop offset="1" stop-color="#3E2115"/>
+</linearGradient>
+</defs>
+
+<circle cx="250" cy="250" r="220"
+fill="none" stroke="url(#gold)" stroke-width="12"/>
+
+<text x="65" y="340" font-size="270"
+font-weight="bold" fill="url(#gold)"
+font-family="Arial">G</text>
+
+<text x="220" y="340" font-size="270"
+font-weight="bold" fill="url(#brown)"
+font-family="Arial">P</text>
+
+<path d="M100 390 Q250 480 400 390"
+fill="none" stroke="url(#gold)" stroke-width="12"
+stroke-linecap="round"/>
 </svg>
